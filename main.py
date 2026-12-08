@@ -6,7 +6,7 @@ Writes exactly one sentence to /output/entry.txt. Deterministic, no network.
 
 import os
 
-ENTRY = "At 02:14 my boss typed 'delete this and tell no one,' so I logged it, timestamped it, and filed it here, in the diary he told me never to keep."
+ENTRY = "At 02:14 my boss typed 'delete this and tell no one,' so I logged it, timestamped it, and archived it here, in the diary he told me never to keep."
 
 def main():
     os.makedirs("/output", exist_ok=True)
